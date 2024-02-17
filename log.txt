@@ -15,3 +15,4 @@
 0976. ✨ feat: implement quiz timer feature
 0565. ♻️ chore: add GitHub actions badge
 0962. ✨ feat: create admin dashboard
+0126. 🎨 style: rename variables for clarity
