@@ -25,3 +25,4 @@
 0417. 🎨 style: rename variables for clarity
 0013. ✅ test: increase coverage on auth module
 0813. 🔧 refactor: organize models into subfolders
+0566. 📚 docs: write FAQ section
