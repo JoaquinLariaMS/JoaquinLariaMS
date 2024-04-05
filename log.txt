@@ -29,3 +29,4 @@
 0497. 🔧 refactor: refactor quiz grading logic
 0304. 🔧 refactor: remove redundant code blocks
 0033. 🎨 style: apply consistent indentation
+0412. ✅ test: increase coverage on auth module
