@@ -45,3 +45,4 @@
 0806. 📚 docs: improve code comments in utils
 0540. ♻️ chore: add GitHub actions badge
 0037. 🐛 fix: correct typo in registration form
+0460. 📚 docs: write FAQ section
