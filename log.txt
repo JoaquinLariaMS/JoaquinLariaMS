@@ -57,3 +57,4 @@
 0847. ♻️ chore: clean up unused files
 0955. 🔧 refactor: remove redundant code blocks
 0213. ✅ test: add integration test for /submit endpoint
+0124. 🎨 style: reformat files with black
