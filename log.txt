@@ -59,3 +59,4 @@
 0213. ✅ test: add integration test for /submit endpoint
 0124. 🎨 style: reformat files with black
 0289. 🐛 fix: resolve issue with date parsing
+0205. 📚 docs: update README with setup steps
