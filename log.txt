@@ -61,3 +61,4 @@
 0289. 🐛 fix: resolve issue with date parsing
 0205. 📚 docs: update README with setup steps
 0928. 🎨 style: apply consistent indentation
+0935. 📚 docs: update README with setup steps
