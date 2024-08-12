@@ -64,3 +64,4 @@
 0935. 📚 docs: update README with setup steps
 0840. 🔧 refactor: refactor quiz grading logic
 0960. ✅ test: increase coverage on auth module
+0132. ✅ test: add unit test for quiz service
