@@ -71,3 +71,4 @@
 0956. 📚 docs: clarify environment setup
 0079. 🐛 fix: correct typo in registration form
 0113. ✨ feat: add user authentication
+0345. 📚 docs: document token refresh logic
