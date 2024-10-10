@@ -77,3 +77,4 @@
 0096. 🐛 fix: prevent crash on empty input
 0816. 🔧 refactor: organize models into subfolders
 0927. ♻️ chore: bump dependencies
+0696. 🔧 refactor: clean up auth middleware
