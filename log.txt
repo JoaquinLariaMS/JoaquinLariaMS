@@ -89,3 +89,4 @@
 0612. ✅ test: test user registration edge cases
 0020. ✅ test: add integration test for /submit endpoint
 0873. 🚀 perf: cache repeated calculations
+0044. ✅ test: add unit test for quiz service
