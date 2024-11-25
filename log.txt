@@ -92,3 +92,4 @@
 0044. ✅ test: add unit test for quiz service
 0625. 🐛 fix: handle 500 error in quiz API
 0382. 📚 docs: improve code comments in utils
+0361. ✨ feat: support email verification
