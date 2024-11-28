@@ -93,3 +93,4 @@
 0625. 🐛 fix: handle 500 error in quiz API
 0382. 📚 docs: improve code comments in utils
 0361. ✨ feat: support email verification
+0777. 📚 docs: document token refresh logic
