@@ -94,3 +94,4 @@
 0382. 📚 docs: improve code comments in utils
 0361. ✨ feat: support email verification
 0777. 📚 docs: document token refresh logic
+0671. 🐛 fix: fix null pointer exception on login
