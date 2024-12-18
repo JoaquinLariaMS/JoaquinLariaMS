@@ -99,3 +99,4 @@
 0878. 🔧 refactor: split large controller into smaller functions
 0854. ♻️ chore: rename env.example
 0350. 🚀 perf: cache repeated calculations
+0338. ♻️ chore: add GitHub actions badge
