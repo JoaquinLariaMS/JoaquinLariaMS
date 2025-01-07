@@ -101,3 +101,4 @@
 0350. 🚀 perf: cache repeated calculations
 0338. ♻️ chore: add GitHub actions badge
 0844. 📚 docs: update README with setup steps
+0078. ♻️ chore: update .gitignore
