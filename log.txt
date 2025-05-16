@@ -132,3 +132,4 @@
 0441. 📚 docs: add API usage examples
 0041. 🐛 fix: fix broken CSS in mobile view
 0503. ♻️ chore: rename env.example
+0403. ✅ test: mock database connection in test suite
