@@ -135,3 +135,4 @@
 0403. ✅ test: mock database connection in test suite
 0459. 🔧 refactor: organize models into subfolders
 0674. 🔧 refactor: split large controller into smaller functions
+0329. 📚 docs: update README with setup steps
