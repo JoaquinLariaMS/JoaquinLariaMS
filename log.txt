@@ -138,3 +138,4 @@
 0329. 📚 docs: update README with setup steps
 0107. 🐛 fix: prevent crash on empty input
 0616. 🚀 perf: lazy-load components
+0662. ♻️ chore: clean up unused files
