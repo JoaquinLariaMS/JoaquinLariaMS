@@ -139,3 +139,4 @@
 0107. 🐛 fix: prevent crash on empty input
 0616. 🚀 perf: lazy-load components
 0662. ♻️ chore: clean up unused files
+0464. 🎨 style: remove trailing whitespace
