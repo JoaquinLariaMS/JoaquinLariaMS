@@ -146,3 +146,4 @@
 0271. ✅ test: add unit test for quiz service
 0332. 🎨 style: standardize quote style
 0070. ✨ feat: implement quiz timer feature
+0146. 🎨 style: apply consistent indentation
