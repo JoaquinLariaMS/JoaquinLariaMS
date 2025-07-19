@@ -151,3 +151,4 @@
 0035. ✅ test: increase coverage on auth module
 0852. ✨ feat: enable dark mode toggle
 0363. 📚 docs: clarify environment setup
+0305. ✨ feat: enable dark mode toggle
