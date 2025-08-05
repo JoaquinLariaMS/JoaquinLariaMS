@@ -154,3 +154,4 @@
 0305. ✨ feat: enable dark mode toggle
 0268. 🐛 fix: prevent crash on empty input
 0001. 🚀 perf: cache repeated calculations
+0835. 🐛 fix: prevent crash on empty input
