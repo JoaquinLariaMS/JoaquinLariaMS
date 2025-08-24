@@ -157,3 +157,4 @@
 0835. 🐛 fix: prevent crash on empty input
 0234. ♻️ chore: rename env.example
 0606. 📚 docs: improve code comments in utils
+0293. ✅ test: add integration test for /submit endpoint
