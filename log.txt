@@ -159,3 +159,4 @@
 0606. 📚 docs: improve code comments in utils
 0293. ✅ test: add integration test for /submit endpoint
 0692. ✅ test: add integration test for /submit endpoint
+0359. 🔧 refactor: clean up auth middleware
