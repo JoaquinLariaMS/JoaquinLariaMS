@@ -162,3 +162,4 @@
 0359. 🔧 refactor: clean up auth middleware
 0564. 📚 docs: clarify environment setup
 0749. ✨ feat: support email verification
+0054. ♻️ chore: update .gitignore
