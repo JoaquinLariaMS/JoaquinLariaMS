@@ -163,3 +163,4 @@
 0564. 📚 docs: clarify environment setup
 0749. ✨ feat: support email verification
 0054. ♻️ chore: update .gitignore
+0024. 📚 docs: write FAQ section
