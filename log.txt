@@ -178,3 +178,4 @@
 0387. ✨ feat: enable dark mode toggle
 0605. ✨ feat: support email verification
 0574. ✨ feat: enable dark mode toggle
+0794. ♻️ chore: clean up unused files
