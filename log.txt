@@ -185,3 +185,4 @@
 0883. 📚 docs: improve code comments in utils
 0277. 🎨 style: standardize quote style
 0058. ♻️ chore: add GitHub actions badge
+0356. 📚 docs: write FAQ section
