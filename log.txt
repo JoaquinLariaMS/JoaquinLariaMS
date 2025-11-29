@@ -187,3 +187,4 @@
 0058. ♻️ chore: add GitHub actions badge
 0356. 📚 docs: write FAQ section
 0750. 🎨 style: apply consistent indentation
+0921. 🐛 fix: correct typo in registration form
