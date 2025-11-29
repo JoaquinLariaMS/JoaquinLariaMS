@@ -188,3 +188,4 @@
 0356. 📚 docs: write FAQ section
 0750. 🎨 style: apply consistent indentation
 0921. 🐛 fix: correct typo in registration form
+0063. 🐛 fix: handle 500 error in quiz API
